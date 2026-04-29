@@ -9,8 +9,10 @@ class ClassWithTemp {
 
 	void methodWithTemp(int a, String b, int ... varargs) {
 
-		int usableTemp = this.nc;
+		System.out.println(usableTemp(nc));
+	}
 
-		System.out.println(usableTemp);
+	private static int usableTemp(int nc) {
+		return nc;
 	}
 }
