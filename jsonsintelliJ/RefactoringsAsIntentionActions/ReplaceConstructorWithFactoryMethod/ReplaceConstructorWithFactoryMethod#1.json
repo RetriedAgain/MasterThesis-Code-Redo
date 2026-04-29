@@ -1,0 +1,213 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/RetriedAgain/MasterThesis-Code-Redo.git",
+	"sha1": "e371e50d849e8533c5159a8188a959d9f76ed858",
+	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/e371e50d849e8533c5159a8188a959d9f76ed858",
+	"refactorings": [{
+	"type": "Change Method Access Modifier",
+	"description": "Change Method Access Modifier package to private in method private ClassWithConstructorToHide(a int, b String, varArgC int...) from class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHide",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 10,
+		"endLine": 15,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "original method declaration",
+		"codeElement": "package ClassWithConstructorToHide(a int, b String, varArgC int...)"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 10,
+		"endLine": 15,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "method declaration with changed access modifier",
+		"codeElement": "private ClassWithConstructorToHide(a int, b String, varArgC int...)"
+}]
+},
+{
+	"type": "Extract And Move Method",
+	"description": "Extract And Move Method package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide extracted from package testClassWithConstructorToHide() : void in class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHideTest & moved to class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHide",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 13,
+		"endLine": 18,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "package testClassWithConstructorToHide() : void"
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 15,
+		"endLine": 15,
+		"startColumn": 3,
+		"endColumn": 82,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 17,
+		"endLine": 19,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide"
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 18,
+		"endLine": 18,
+		"startColumn": 3,
+		"endColumn": 56,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 13,
+		"endLine": 18,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "package testClassWithConstructorToHide() : void"
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 15,
+		"endLine": 15,
+		"startColumn": 34,
+		"endColumn": 110,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "ClassWithConstructorToHide.createClassWithConstructorToHide(5,\"Test\",3,4)"
+}]
+},
+{
+	"type": "Extract And Move Method",
+	"description": "Extract And Move Method package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide extracted from package classWithConstructorToHideTest() : void in class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHideTest & moved to class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHide",
+	"leftSideLocations": [{
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 20,
+		"endLine": 25,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "package classWithConstructorToHideTest() : void"
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 22,
+		"endLine": 22,
+		"startColumn": 3,
+		"endColumn": 82,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 17,
+		"endLine": 19,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide"
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 18,
+		"endLine": 18,
+		"startColumn": 3,
+		"endColumn": 56,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 20,
+		"endLine": 25,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "package classWithConstructorToHideTest() : void"
+}, {
+		"filePath": "src/test/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHideTest.java",
+		"startLine": 22,
+		"endLine": 22,
+		"startColumn": 34,
+		"endColumn": 110,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "ClassWithConstructorToHide.createClassWithConstructorToHide(5,\"Test\",3,4)"
+}]
+},
+{
+	"type": "Extract And Move Method",
+	"description": "Extract And Move Method package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide extracted from public main(args String[]) : void in class refactoringsasintentionactions.replaceconstructorwithfactorymethod.UsageClass & moved to class refactoringsasintentionactions.replaceconstructorwithfactorymethod.ClassWithConstructorToHide",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/UsageClass.java",
+		"startLine": 4,
+		"endLine": 7,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "public main(args String[]) : void"
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/UsageClass.java",
+		"startLine": 5,
+		"endLine": 5,
+		"startColumn": 3,
+		"endColumn": 82,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 17,
+		"endLine": 19,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "package createClassWithConstructorToHide(a int, b String, varArgC int...) : ClassWithConstructorToHide"
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/ClassWithConstructorToHide.java",
+		"startLine": 18,
+		"endLine": 18,
+		"startColumn": 3,
+		"endColumn": 56,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/UsageClass.java",
+		"startLine": 4,
+		"endLine": 7,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "public main(args String[]) : void"
+}, {
+		"filePath": "src/main/java/refactoringsasintentionactions/replaceconstructorwithfactorymethod/UsageClass.java",
+		"startLine": 5,
+		"endLine": 5,
+		"startColumn": 34,
+		"endColumn": 110,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "ClassWithConstructorToHide.createClassWithConstructorToHide(5,\"Test\",3,4)"
+}]
+}
+]
+}]
+}
