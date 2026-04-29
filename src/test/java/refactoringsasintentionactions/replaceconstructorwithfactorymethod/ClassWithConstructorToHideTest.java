@@ -12,14 +12,14 @@ class ClassWithConstructorToHideTest {
 
 	@Test
 	void testClassWithConstructorToHide() {
-		ClassWithConstructorToHide c = new ClassWithConstructorToHide(5, "Test", 3, 4);
+		ClassWithConstructorToHide c = ClassWithConstructorToHide.createClassWithConstructorToHide(5, "Test", 3, 4);
 		System.out.println(c);
 		assertTrue(true);
 	}
 
 	@Test
 	void classWithConstructorToHideTest() {
-		ClassWithConstructorToHide c = new ClassWithConstructorToHide(5, "Test", 3, 4);
+		ClassWithConstructorToHide c = ClassWithConstructorToHide.createClassWithConstructorToHide(5, "Test", 3, 4);
 		System.out.println(c);
 		assertTrue(true);
 	}
