@@ -1,6 +1,6 @@
 package refactoringsasintentionactions.replaceconstructorwithbuilder;
 
-public class ClassWithConstructorToHide {
+class ClassWithConstructorToHide {
 
 	int a;
 	String b;
