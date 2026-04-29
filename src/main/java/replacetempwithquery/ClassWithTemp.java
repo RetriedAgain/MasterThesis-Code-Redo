@@ -9,8 +9,10 @@ class ClassWithTemp {
 
 	void methodWithTemp(int a, String b, int ... varargs) {
 
-		int usableTemp = a + Integer.parseInt(b) + varargs[0] + 5 + this.nc;
+		System.out.println(secret(varargs[0], nc, b, a));
+	}
 
-		System.out.println(usableTemp);
+	public static int secret(int secret2, int secret3, String secret4, int secret5) {
+		return secret5 + Integer.parseInt(secret4) + secret2 + 5 + secret3;
 	}
 }
