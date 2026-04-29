@@ -9,8 +9,10 @@ class ClassWithTemp {
 
 	void methodWithTemp(int a, String b, int ... varargs) {
 
-		int usableTemp = (int) (55 + Math.random() + this.nc);
+		System.out.println(usableTemp());
+	}
 
-		System.out.println(usableTemp);
+	private int usableTemp() {
+		return (int) (55 + Math.random() + this.nc);
 	}
 }
