@@ -17,7 +17,7 @@ import java.util.List;
  * The Main class creating the zoo in the first place. Primarily for testing purposes.
  */
 public class Main {
-	public static void main(String[] args) {
+	public void main(String[] args) {
 		Animal myTempAnimal = new Animal().createTempAnimal();
 		Animal myTempAnimal2 = new Animal().createTempAnimal();
 		List<Animal> animalsInZoo = new ArrayList<>();
