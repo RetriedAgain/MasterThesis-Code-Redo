@@ -2,8 +2,8 @@
 "commits": [
 {
 	"repository": "https://github.com/RetriedAgain/MasterThesis-Code-Redo.git",
-	"sha1": "700d3de367deac6146b7e5b6f6e6b673c726881b",
-	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/700d3de367deac6146b7e5b6f6e6b673c726881b",
+	"sha1": "bdbf404869d3e1dd597f80483824c9f16f140479",
+	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/bdbf404869d3e1dd597f80483824c9f16f140479",
 	"refactorings": [{
 	"type": "Replace Anonymous With Class",
 	"description": "Replace Anonymous With Class de.Main.main.superPup.new Labrador with de.Main.MyLabrador",
