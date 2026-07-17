@@ -1,0 +1,153 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/RetriedAgain/MasterThesis-Code-Redo.git",
+	"sha1": "5ac419fdf428a3990609727587c9b500e1c39fd7",
+	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/5ac419fdf428a3990609727587c9b500e1c39fd7",
+	"refactorings": [{
+	"type": "Extract Method",
+	"description": "Extract Method private usableTemp(secret1 int, secret2 String, secret3 int[]) : int extracted from package methodWithTemp(a int, b String, varargs int...) : void in class replacetempwithquery.ClassWithTemp",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 15,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "package methodWithTemp(a int, b String, varargs int...) : void"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 3,
+		"endColumn": 61,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 15,
+		"endLine": 17,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "private usableTemp(secret1 int, secret2 String, secret3 int[]) : int"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 16,
+		"endLine": 16,
+		"startColumn": 3,
+		"endColumn": 63,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 13,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "package methodWithTemp(a int, b String, varargs int...) : void"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 22,
+		"endColumn": 47,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "usableTemp(a,b,varargs)"
+}]
+},
+{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter a : int to secret1 : int in method private usableTemp(secret1 int, secret2 String, secret3 int[]) : int from class replacetempwithquery.ClassWithTemp",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 10,
+		"startColumn": 22,
+		"endColumn": 27,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "a : int"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 3,
+		"endColumn": 61,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 15,
+		"endLine": 15,
+		"startColumn": 25,
+		"endColumn": 36,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "secret1 : int"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 16,
+		"endLine": 16,
+		"startColumn": 3,
+		"endColumn": 63,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+},
+{
+	"type": "Rename Parameter",
+	"description": "Rename Parameter b : String to secret2 : String in method private usableTemp(secret1 int, secret2 String, secret3 int[]) : int from class replacetempwithquery.ClassWithTemp",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 10,
+		"startColumn": 29,
+		"endColumn": 37,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "original variable declaration",
+		"codeElement": "b : String"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 3,
+		"endColumn": 61,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "statement referencing the original variable",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 15,
+		"endLine": 15,
+		"startColumn": 38,
+		"endColumn": 52,
+		"codeElementType": "SINGLE_VARIABLE_DECLARATION",
+		"description": "renamed variable declaration",
+		"codeElement": "secret2 : String"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 16,
+		"endLine": 16,
+		"startColumn": 3,
+		"endColumn": 63,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "statement referencing the renamed variable",
+		"codeElement": null
+}]
+}
+]
+}]
+}

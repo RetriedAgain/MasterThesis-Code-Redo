@@ -1,0 +1,42 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/RetriedAgain/MasterThesis-Code-Redo.git",
+	"sha1": "cfb4ff15822c0015eb13652484f5c5157d475825",
+	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/cfb4ff15822c0015eb13652484f5c5157d475825",
+	"refactorings": [{
+	"type": "Encapsulate Attribute",
+	"description": "Encapsulate Attribute private nc : int from class replacetempwithquery.ClassWithTemp",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 8,
+		"endLine": 8,
+		"startColumn": 14,
+		"endColumn": 16,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "original attribute declaration",
+		"codeElement": "private nc : int"
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 8,
+		"endLine": 8,
+		"startColumn": 14,
+		"endColumn": 16,
+		"codeElementType": "FIELD_DECLARATION",
+		"description": "encapsulated attribute declaration",
+		"codeElement": "private nc : int"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 15,
+		"endLine": 17,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "added getter method",
+		"codeElement": "private usableTemp(nc int) : int"
+}]
+}
+]
+}]
+}

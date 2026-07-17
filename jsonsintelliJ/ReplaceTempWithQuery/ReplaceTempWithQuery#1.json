@@ -1,0 +1,69 @@
+{
+"commits": [
+{
+	"repository": "https://github.com/RetriedAgain/MasterThesis-Code-Redo.git",
+	"sha1": "914d179a56eacbe64e4d06e255d130f19870dc73",
+	"url": "https://github.com/RetriedAgain/MasterThesis-Code-Redo/commit/914d179a56eacbe64e4d06e255d130f19870dc73",
+	"refactorings": [{
+	"type": "Extract Method",
+	"description": "Extract Method private usableTemp(a int, b String, varargs int[]) : int extracted from package methodWithTemp(a int, b String, varargs int...) : void in class replacetempwithquery.ClassWithTemp",
+	"leftSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 15,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration before extraction",
+		"codeElement": "package methodWithTemp(a int, b String, varargs int...) : void"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 3,
+		"endColumn": 61,
+		"codeElementType": "VARIABLE_DECLARATION_STATEMENT",
+		"description": "extracted code from source method declaration",
+		"codeElement": null
+}],
+	"rightSideLocations": [{
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 15,
+		"endLine": 17,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "extracted method declaration",
+		"codeElement": "private usableTemp(a int, b String, varargs int[]) : int"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 16,
+		"endLine": 16,
+		"startColumn": 3,
+		"endColumn": 51,
+		"codeElementType": "RETURN_STATEMENT",
+		"description": "extracted code to extracted method declaration",
+		"codeElement": null
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 10,
+		"endLine": 13,
+		"startColumn": 2,
+		"endColumn": 3,
+		"codeElementType": "METHOD_DECLARATION",
+		"description": "source method declaration after extraction",
+		"codeElement": "package methodWithTemp(a int, b String, varargs int...) : void"
+}, {
+		"filePath": "src/main/java/replacetempwithquery/ClassWithTemp.java",
+		"startLine": 12,
+		"endLine": 12,
+		"startColumn": 22,
+		"endColumn": 47,
+		"codeElementType": "METHOD_INVOCATION",
+		"description": "extracted method invocation",
+		"codeElement": "usableTemp(a,b,varargs)"
+}]
+}
+]
+}]
+}
